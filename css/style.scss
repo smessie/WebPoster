@@ -5,15 +5,22 @@ $theme-color-light: #f0fdf4;
 $theme-color-muted: #6b7280;
 $theme-font-family: Candara, sans-serif;
 
-body {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  overflow: hidden;
-  margin: calc(1189px / -2) 0 0 calc(841px / -2);
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: auto;
+  background: gray;
+}
+
+#poster-wrapper {
   width: 841px;
   height: 1189px;
-  background-color: gray;
+  margin: auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 #app {
@@ -146,6 +153,9 @@ small {
 @media print {
   body {
     background: white;
+  }
+
+  #poster-wrapper {
     transform: none !important;
   }
 
